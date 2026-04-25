@@ -1,0 +1,14 @@
+Student Name 	   :- Aakash
+Student Roll-Number :- 01
+Student Subjects    :- 7
+Marks :- 50 60 70 80 90 100 80 
+Total   :- 530
+Average :- 75.7143
+----------------------
+Student Name 	   :- Kohli
+Student Roll-Number :- 02
+Student Subjects    :- 7
+Marks :- 80 86 85 40 55 91 87 
+Total   :- 524
+Average :- 74.8571
+----------------------
